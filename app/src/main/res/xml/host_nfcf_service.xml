@@ -3,4 +3,5 @@
     android:description="@string/service_desc">
     <nfcid2-filter android:name="02FE000000000000" />
     <system-code-filter android:name="4000" />
+    <t3tPmm-filter android:name="00F1000000014300" />
 </host-nfcf-service>
